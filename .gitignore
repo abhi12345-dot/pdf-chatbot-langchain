@@ -1,0 +1,28 @@
+# Environment
+.env
+
+# Vector store (regenerate with ingest.py — no need to commit)
+vectorstore/*.faiss
+vectorstore/*.pkl
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# PDFs (usually too large for GitHub)
+pdfs/*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
